@@ -1,0 +1,46 @@
+  525  git clone git@github.com:pearse1104/DevOpsCA2q1 
+  526  ls
+  527  cd DevOpsCA2q1/
+  528  ls
+  529  ls -h -a
+  530  rm -rf .git
+  531  ls -h -a
+  532  cd ..
+  533  ls
+  534  cd DevOpsCA2q1/
+  535  ls
+  536  clear
+  537  git init 
+  538  git status
+  539  mkdir .github/workflows
+  540  mkdir .github 
+  541  mkdir .github/workflows
+  542  mv cicd.yml .github/workflows
+  543  ls
+  544  ls -a
+  545  git status
+  546  git add .
+  547  git commit -m "Initial Commit"
+  548  cd .github/workflows
+  549  ls
+  550  nano cicd.yml
+  551  cd ../..
+  552  ls
+  553  nano index.html
+  554  git status
+  555  git add .github/workflows/cicd.yml 
+  556  git add index.html 
+  557  git commit -m "Fixes to cicd.yml"
+  558  git remote add origin git@github.com:Karl-TUD/DevOpsCA2q1.git
+  559  git push -u origin main
+  560  nano .github/workflows/cicd.yml
+  561  git add .github/workflows/cicd.yml 
+  562  git commit -m "More Fixes on CICD.yml"
+  563  git push
+  564  nano index.html 
+  565  git add index.html 
+  566  git commit -m "Added space to index.html to test CICD"
+  567  git push
+  568  whoami > Me.txt
+  569  cat Me.txt 
+  570  history > History.txt
